@@ -1,52 +1,52 @@
 {
   "world": {
     "name": "Ventania",
-    "day": 233,
-    "date": "2026-11-27",
+    "day": 234,
+    "date": "2026-11-28",
     "season": "otoño",
-    "seasonDay": 54,
-    "climate": "frío seco",
+    "seasonDay": 55,
+    "climate": "templado",
     "resources": {
       "food": 89,
-      "energy": 31,
+      "energy": 32,
       "mood": 0
     },
     "todayEvents": [
       {
-        "id": "local_1795812870467_2ko",
-        "date": "2026-11-27",
-        "day": 233,
+        "id": "local_1795895082671_zxs",
+        "date": "2026-11-28",
+        "day": 234,
         "source": "local",
         "name": "Sal Tierra",
-        "category": "contemplativo",
-        "text": "Sal Tierra caminó descalzo por el jardín de musgo. La tierra estaba tibia. Se quedó quieto un largo rato."
-      },
-      {
-        "id": "local_1795812870467_4m6",
-        "date": "2026-11-27",
-        "day": 233,
-        "source": "local",
-        "name": "Zerda",
         "category": "trivial",
-        "text": "Zerda enseñó a tres niños a construir papalotes con materiales reciclados. Los llamaron \"dragones del viento\"."
+        "text": "Sal Tierra catalogó semillas del banco comunal y encontró una variedad que nadie recordaba haber guardado."
       },
       {
-        "id": "local_1795812870467_vy2",
-        "date": "2026-11-27",
-        "day": 233,
-        "source": "local",
-        "name": "Luma Río",
-        "category": "fantástico",
-        "text": "Luma Río encontró en su jardín una planta que no existía ayer. Sus flores cambian de color según quién las mira."
-      },
-      {
-        "id": "local_1795812870467_cnp",
-        "date": "2026-11-27",
-        "day": 233,
+        "id": "local_1795895082671_2ct",
+        "date": "2026-11-28",
+        "day": 234,
         "source": "local",
         "name": "Ari Sol",
+        "category": "contemplativo",
+        "text": "Ari Sol se despertó antes del amanecer y contempló el cielo cambiando de color sobre los paneles solares."
+      },
+      {
+        "id": "local_1795895082671_1y6",
+        "date": "2026-11-28",
+        "day": 234,
+        "source": "local",
+        "name": "Vela Nube",
         "category": "interpersonal",
-        "text": "Ari Sol dio el primer paso para reconciliarse con alguien después de semanas de silencio. Fue difícil. Fue necesario."
+        "text": "Vela Nube dio el primer paso para reconciliarse con alguien después de semanas de silencio. Fue difícil. Fue necesario."
+      },
+      {
+        "id": "local_1795895082671_2fr",
+        "date": "2026-11-28",
+        "day": 234,
+        "source": "local",
+        "name": "Vela Nube",
+        "category": "trivial",
+        "text": "Vela Nube pasó el día sin hacer nada productivo y por primera vez en mucho tiempo, eso estuvo perfectamente bien."
       }
     ]
   },
@@ -72,7 +72,7 @@
       "id": "c2",
       "name": "Iko",
       "type": "robot",
-      "age": 240,
+      "age": 241,
       "role": "compositor y filósofo",
       "location": "Taller Comunal",
       "traits": [
@@ -156,7 +156,7 @@
       "id": "c7",
       "name": "Zerda",
       "type": "robot",
-      "age": 245,
+      "age": 246,
       "role": "agrónoma autónoma",
       "location": "Granja Central",
       "traits": [
@@ -189,7 +189,7 @@
       "id": "c9",
       "name": "Vex",
       "type": "interdimensional",
-      "age": 233,
+      "age": 234,
       "role": "observador de umbrales",
       "location": "La Frontera",
       "traits": [
@@ -381,7 +381,7 @@
       "id": "c_1782568347977",
       "name": "Luma Río",
       "type": "humano",
-      "age": 152,
+      "age": 153,
       "role": "recién nacido",
       "location": "Zona Este",
       "traits": [
@@ -492,7 +492,7 @@
       "id": "c_1785768493087",
       "name": "Luma Bruma",
       "type": "humano",
-      "age": 115,
+      "age": 116,
       "role": "recién nacido",
       "location": "Zona Este",
       "traits": [
@@ -507,7 +507,7 @@
       "id": "c_1786026131546",
       "name": "Vela Nube",
       "type": "humano",
-      "age": 112,
+      "age": 113,
       "role": "recién nacido",
       "location": "Granja Central",
       "traits": [
@@ -570,7 +570,7 @@
       "id": "c_1787489264358",
       "name": "Ari Sol",
       "type": "humano",
-      "age": 95,
+      "age": 96,
       "role": "recién nacido",
       "location": "Plaza Central",
       "traits": [
@@ -617,7 +617,7 @@
       "id": "c_1788202704488",
       "name": "Bel Nube",
       "type": "humano",
-      "age": 87,
+      "age": 88,
       "role": "recién nacido",
       "location": "Plaza Central",
       "traits": [
@@ -632,7 +632,7 @@
       "id": "c_1789056405219_i",
       "name": "Vela Luz",
       "type": "humano",
-      "age": 108,
+      "age": 109,
       "role": "recién llegado",
       "location": "El Mirador",
       "traits": [
@@ -647,7 +647,7 @@
       "id": "c_1789662944869_i",
       "name": "Noa Bruma",
       "type": "robot",
-      "age": 104,
+      "age": 105,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -662,7 +662,7 @@
       "id": "c_1789832400392_i",
       "name": "Noa Río",
       "type": "humano",
-      "age": 91,
+      "age": 92,
       "role": "recién llegado",
       "location": "Plaza Central",
       "traits": [
@@ -677,7 +677,7 @@
       "id": "c_1790180970017_i",
       "name": "Luma Musgo",
       "type": "humano",
-      "age": 88,
+      "age": 89,
       "role": "recién llegado",
       "location": "Plaza Central",
       "traits": [
@@ -692,7 +692,7 @@
       "id": "c_1790962840672",
       "name": "Sal Tierra",
       "type": "humano",
-      "age": 55,
+      "age": 56,
       "role": "recién nacido",
       "location": "Granja Central",
       "traits": [
@@ -707,7 +707,7 @@
       "id": "c_1791043207272",
       "name": "Vela Musgo",
       "type": "humano",
-      "age": 54,
+      "age": 55,
       "role": "recién nacido",
       "location": "El Mirador",
       "traits": [
@@ -722,7 +722,7 @@
       "id": "c_1791310078016_i",
       "name": "Gael Bruma",
       "type": "humano",
-      "age": 97,
+      "age": 98,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -737,7 +737,7 @@
       "id": "c_1791484775498_i",
       "name": "Juno Tierra",
       "type": "humano",
-      "age": 89,
+      "age": 90,
       "role": "recién llegado",
       "location": "El Mirador",
       "traits": [
@@ -752,7 +752,7 @@
       "id": "c_1792688048802_i",
       "name": "Sal Savia",
       "type": "humano",
-      "age": 55,
+      "age": 56,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -767,7 +767,7 @@
       "id": "c_1793991955991",
       "name": "Remi Raíz",
       "type": "humano",
-      "age": 21,
+      "age": 22,
       "role": "recién nacido",
       "location": "Lago del Sur",
       "traits": [
@@ -782,7 +782,7 @@
       "id": "c_1794597868342_i",
       "name": "Bel Nube",
       "type": "humano",
-      "age": 50,
+      "age": 51,
       "role": "recién llegado",
       "location": "Zona Este",
       "traits": [
@@ -813,7 +813,7 @@
       "id": "c_1795287257775_i",
       "name": "Bel Sol",
       "type": "humano",
-      "age": 45,
+      "age": 46,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -868,6 +868,42 @@
     }
   ],
   "history": [
+    {
+      "id": "local_1795895082671_zxs",
+      "date": "2026-11-28",
+      "day": 234,
+      "source": "local",
+      "name": "Sal Tierra",
+      "category": "trivial",
+      "text": "Sal Tierra catalogó semillas del banco comunal y encontró una variedad que nadie recordaba haber guardado."
+    },
+    {
+      "id": "local_1795895082671_2ct",
+      "date": "2026-11-28",
+      "day": 234,
+      "source": "local",
+      "name": "Ari Sol",
+      "category": "contemplativo",
+      "text": "Ari Sol se despertó antes del amanecer y contempló el cielo cambiando de color sobre los paneles solares."
+    },
+    {
+      "id": "local_1795895082671_1y6",
+      "date": "2026-11-28",
+      "day": 234,
+      "source": "local",
+      "name": "Vela Nube",
+      "category": "interpersonal",
+      "text": "Vela Nube dio el primer paso para reconciliarse con alguien después de semanas de silencio. Fue difícil. Fue necesario."
+    },
+    {
+      "id": "local_1795895082671_2fr",
+      "date": "2026-11-28",
+      "day": 234,
+      "source": "local",
+      "name": "Vela Nube",
+      "category": "trivial",
+      "text": "Vela Nube pasó el día sin hacer nada productivo y por primera vez en mucho tiempo, eso estuvo perfectamente bien."
+    },
     {
       "id": "local_1795812870467_2ko",
       "date": "2026-11-27",
@@ -1731,42 +1767,6 @@
       "name": "Vela Luz",
       "category": "contemplativo",
       "text": "Vela Luz caminó descalzo por el jardín de musgo. La tierra estaba tibia. Se quedó quieto un largo rato."
-    },
-    {
-      "id": "local_1793907781304_0p4",
-      "date": "2026-11-05",
-      "day": 211,
-      "source": "local",
-      "name": "Zerda",
-      "category": "trivial",
-      "text": "Zerda horneó pan de masa madre. El aroma convocó a media docena de vecinos sin que nadie los invitara."
-    },
-    {
-      "id": "local_1793907781304_fyy",
-      "date": "2026-11-05",
-      "day": 211,
-      "source": "local",
-      "name": "Vela Musgo",
-      "category": "ecológico",
-      "text": "Una tormenta inesperada pasó sobre el sector de Vela Musgo. Duró poco pero dejó el aire oliendo a promesas."
-    },
-    {
-      "id": "local_1793907781304_kou",
-      "date": "2026-11-05",
-      "day": 211,
-      "source": "local",
-      "name": "Zerda",
-      "category": "fantástico",
-      "text": "Zerda encontró en su jardín una planta que no existía ayer. Sus flores cambian de color según quién las mira."
-    },
-    {
-      "id": "local_1793820805814_dg7",
-      "date": "2026-11-04",
-      "day": 210,
-      "source": "local",
-      "name": "Vex",
-      "category": "ecológico",
-      "text": "Una tormenta inesperada pasó sobre el sector de Vex. Duró poco pero dejó el aire oliendo a promesas."
     }
   ]
 }
