@@ -1,61 +1,52 @@
 {
   "world": {
     "name": "Ventania",
-    "day": 235,
-    "date": "2026-11-29",
+    "day": 236,
+    "date": "2026-12-01",
     "season": "otoño",
-    "seasonDay": 56,
+    "seasonDay": 57,
     "climate": "tormenta suave",
     "resources": {
-      "food": 89,
-      "energy": 30,
+      "food": 91,
+      "energy": 29,
       "mood": 0
     },
     "todayEvents": [
       {
-        "id": "local_1795983062461_ygt",
-        "date": "2026-11-29",
-        "day": 235,
+        "id": "local_1796088662583_q47",
+        "date": "2026-12-01",
+        "day": 236,
         "source": "local",
-        "name": "Juno Tierra",
+        "name": "Sal Tierra",
         "category": "fantástico",
-        "text": "Juno Tierra fue testigo de cómo un portal de luz azul se abrió brevemente en la ladera de la montaña. No dejó rastro."
+        "text": "Sal Tierra encontró en su jardín una planta que no existía ayer. Sus flores cambian de color según quién las mira."
       },
       {
-        "id": "local_1795983062461_0nd",
-        "date": "2026-11-29",
-        "day": 235,
+        "id": "local_1796088662583_6jz",
+        "date": "2026-12-01",
+        "day": 236,
         "source": "local",
-        "name": "Luma Musgo",
-        "category": "fantástico",
-        "text": "Luma Musgo encontró en el molino abandonado una habitación nueva que nadie había visto. Contenía mapas de otro tiempo."
-      },
-      {
-        "id": "local_1795983062461_qk1",
-        "date": "2026-11-29",
-        "day": 235,
-        "source": "local",
-        "name": "Bel Sol",
-        "category": "contemplativo",
-        "text": "Bel Sol pasó la tarde bajo el árbol de mimbre. Las hojas susurraban algo parecido a una canción de cuna."
-      },
-      {
-        "id": "local_1795983062461_j6b",
-        "date": "2026-11-29",
-        "day": 235,
-        "source": "local",
-        "name": "Zerda",
+        "name": "Bel Nube",
         "category": "trivial",
-        "text": "Zerda preparó una olla de sopa de verduras y la repartió entre los vecinos. Alguien dijo que era la mejor del año."
+        "text": "Bel Nube horneó pan de masa madre. El aroma convocó a media docena de vecinos sin que nadie los invitara."
       },
       {
-        "id": "v_1795983062461a",
-        "date": "2026-11-29",
-        "day": 235,
-        "source": "mundo",
-        "name": "Gael Musgo",
-        "category": "llegada",
-        "text": "Gael Musgo llegó al mundo hoy."
+        "id": "local_1796088662583_ua7",
+        "date": "2026-12-01",
+        "day": 236,
+        "source": "local",
+        "name": "Sal Savia",
+        "category": "fantástico",
+        "text": "Sal Savia encontró en su jardín una planta que no existía ayer. Sus flores cambian de color según quién las mira."
+      },
+      {
+        "id": "local_1796088662583_r90",
+        "date": "2026-12-01",
+        "day": 236,
+        "source": "local",
+        "name": "Sal Tierra",
+        "category": "fantástico",
+        "text": "Vex se materializó cerca de Sal Tierra y dejó una nota en un idioma que nadie ha identificado. Sal Tierra la guardó."
       }
     ]
   },
@@ -81,7 +72,7 @@
       "id": "c2",
       "name": "Iko",
       "type": "robot",
-      "age": 242,
+      "age": 243,
       "role": "compositor y filósofo",
       "location": "Taller Comunal",
       "traits": [
@@ -165,7 +156,7 @@
       "id": "c7",
       "name": "Zerda",
       "type": "robot",
-      "age": 247,
+      "age": 248,
       "role": "agrónoma autónoma",
       "location": "Granja Central",
       "traits": [
@@ -198,7 +189,7 @@
       "id": "c9",
       "name": "Vex",
       "type": "interdimensional",
-      "age": 235,
+      "age": 236,
       "role": "observador de umbrales",
       "location": "La Frontera",
       "traits": [
@@ -390,7 +381,7 @@
       "id": "c_1782568347977",
       "name": "Luma Río",
       "type": "humano",
-      "age": 154,
+      "age": 155,
       "role": "recién nacido",
       "location": "Zona Este",
       "traits": [
@@ -501,7 +492,7 @@
       "id": "c_1785768493087",
       "name": "Luma Bruma",
       "type": "humano",
-      "age": 117,
+      "age": 118,
       "role": "recién nacido",
       "location": "Zona Este",
       "traits": [
@@ -516,7 +507,7 @@
       "id": "c_1786026131546",
       "name": "Vela Nube",
       "type": "humano",
-      "age": 114,
+      "age": 115,
       "role": "recién nacido",
       "location": "Granja Central",
       "traits": [
@@ -579,7 +570,7 @@
       "id": "c_1787489264358",
       "name": "Ari Sol",
       "type": "humano",
-      "age": 97,
+      "age": 98,
       "role": "recién nacido",
       "location": "Plaza Central",
       "traits": [
@@ -626,7 +617,7 @@
       "id": "c_1788202704488",
       "name": "Bel Nube",
       "type": "humano",
-      "age": 89,
+      "age": 90,
       "role": "recién nacido",
       "location": "Plaza Central",
       "traits": [
@@ -641,7 +632,7 @@
       "id": "c_1789056405219_i",
       "name": "Vela Luz",
       "type": "humano",
-      "age": 110,
+      "age": 111,
       "role": "recién llegado",
       "location": "El Mirador",
       "traits": [
@@ -656,7 +647,7 @@
       "id": "c_1789662944869_i",
       "name": "Noa Bruma",
       "type": "robot",
-      "age": 106,
+      "age": 107,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -671,7 +662,7 @@
       "id": "c_1789832400392_i",
       "name": "Noa Río",
       "type": "humano",
-      "age": 93,
+      "age": 94,
       "role": "recién llegado",
       "location": "Plaza Central",
       "traits": [
@@ -686,7 +677,7 @@
       "id": "c_1790180970017_i",
       "name": "Luma Musgo",
       "type": "humano",
-      "age": 90,
+      "age": 91,
       "role": "recién llegado",
       "location": "Plaza Central",
       "traits": [
@@ -701,7 +692,7 @@
       "id": "c_1790962840672",
       "name": "Sal Tierra",
       "type": "humano",
-      "age": 57,
+      "age": 58,
       "role": "recién nacido",
       "location": "Granja Central",
       "traits": [
@@ -716,7 +707,7 @@
       "id": "c_1791043207272",
       "name": "Vela Musgo",
       "type": "humano",
-      "age": 56,
+      "age": 57,
       "role": "recién nacido",
       "location": "El Mirador",
       "traits": [
@@ -731,7 +722,7 @@
       "id": "c_1791310078016_i",
       "name": "Gael Bruma",
       "type": "humano",
-      "age": 99,
+      "age": 100,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -746,7 +737,7 @@
       "id": "c_1791484775498_i",
       "name": "Juno Tierra",
       "type": "humano",
-      "age": 91,
+      "age": 92,
       "role": "recién llegado",
       "location": "El Mirador",
       "traits": [
@@ -761,7 +752,7 @@
       "id": "c_1792688048802_i",
       "name": "Sal Savia",
       "type": "humano",
-      "age": 57,
+      "age": 58,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -776,7 +767,7 @@
       "id": "c_1793991955991",
       "name": "Remi Raíz",
       "type": "humano",
-      "age": 23,
+      "age": 24,
       "role": "recién nacido",
       "location": "Lago del Sur",
       "traits": [
@@ -791,7 +782,7 @@
       "id": "c_1794597868342_i",
       "name": "Bel Nube",
       "type": "humano",
-      "age": 52,
+      "age": 53,
       "role": "recién llegado",
       "location": "Zona Este",
       "traits": [
@@ -822,7 +813,7 @@
       "id": "c_1795287257775_i",
       "name": "Bel Sol",
       "type": "humano",
-      "age": 47,
+      "age": 48,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -837,7 +828,7 @@
       "id": "c_1795983062259_i",
       "name": "Gael Musgo",
       "type": "animal",
-      "age": 19,
+      "age": 20,
       "role": "recién llegado",
       "location": "Granja Central",
       "traits": [
@@ -892,6 +883,42 @@
     }
   ],
   "history": [
+    {
+      "id": "local_1796088662583_q47",
+      "date": "2026-12-01",
+      "day": 236,
+      "source": "local",
+      "name": "Sal Tierra",
+      "category": "fantástico",
+      "text": "Sal Tierra encontró en su jardín una planta que no existía ayer. Sus flores cambian de color según quién las mira."
+    },
+    {
+      "id": "local_1796088662583_6jz",
+      "date": "2026-12-01",
+      "day": 236,
+      "source": "local",
+      "name": "Bel Nube",
+      "category": "trivial",
+      "text": "Bel Nube horneó pan de masa madre. El aroma convocó a media docena de vecinos sin que nadie los invitara."
+    },
+    {
+      "id": "local_1796088662583_ua7",
+      "date": "2026-12-01",
+      "day": 236,
+      "source": "local",
+      "name": "Sal Savia",
+      "category": "fantástico",
+      "text": "Sal Savia encontró en su jardín una planta que no existía ayer. Sus flores cambian de color según quién las mira."
+    },
+    {
+      "id": "local_1796088662583_r90",
+      "date": "2026-12-01",
+      "day": 236,
+      "source": "local",
+      "name": "Sal Tierra",
+      "category": "fantástico",
+      "text": "Vex se materializó cerca de Sal Tierra y dejó una nota en un idioma que nadie ha identificado. Sal Tierra la guardó."
+    },
     {
       "id": "local_1795983062461_ygt",
       "date": "2026-11-29",
@@ -1755,42 +1782,6 @@
       "name": "Juno Tierra",
       "category": "fantástico",
       "text": "Juno Tierra encontró en su jardín una planta que no existía ayer. Sus flores cambian de color según quién las mira."
-    },
-    {
-      "id": "local_1794073067442_eg9",
-      "date": "2026-11-07",
-      "day": 213,
-      "source": "local",
-      "name": "Luma Bruma",
-      "category": "fantástico",
-      "text": "Luma Bruma encontró en su jardín una planta que no existía ayer. Sus flores cambian de color según quién las mira."
-    },
-    {
-      "id": "local_1794073067442_xdt",
-      "date": "2026-11-07",
-      "day": 213,
-      "source": "local",
-      "name": "Noa Río",
-      "category": "trivial",
-      "text": "Noa Río preparó una olla de sopa de verduras y la repartió entre los vecinos. Alguien dijo que era la mejor del año."
-    },
-    {
-      "id": "local_1794073067442_eyf",
-      "date": "2026-11-07",
-      "day": 213,
-      "source": "local",
-      "name": "Luma Río",
-      "category": "ecológico",
-      "text": "Una tormenta inesperada pasó sobre el sector de Luma Río. Duró poco pero dejó el aire oliendo a promesas."
-    },
-    {
-      "id": "local_1793991956156_162",
-      "date": "2026-11-06",
-      "day": 212,
-      "source": "local",
-      "name": "Gael Bruma",
-      "category": "trivial",
-      "text": "Gael Bruma enseñó a tres niños a construir papalotes con materiales reciclados. Los llamaron \"dragones del viento\"."
     }
   ]
 }
