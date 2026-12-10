@@ -1,52 +1,52 @@
 {
   "world": {
     "name": "Ventania",
-    "day": 243,
-    "date": "2026-12-08",
+    "day": 244,
+    "date": "2026-12-10",
     "season": "otoño",
-    "seasonDay": 64,
-    "climate": "ventoso",
+    "seasonDay": 65,
+    "climate": "nublado",
     "resources": {
-      "food": 88,
-      "energy": 26,
+      "food": 89,
+      "energy": 23,
       "mood": 0
     },
     "todayEvents": [
       {
-        "id": "local_1796772010774_e2f",
-        "date": "2026-12-08",
-        "day": 243,
+        "id": "local_1796870433883_ox6",
+        "date": "2026-12-10",
+        "day": 244,
         "source": "local",
-        "name": "Luma Río",
+        "name": "Sal Savia",
+        "category": "trivial",
+        "text": "Sal Savia pasó la mañana reparando bicicletas en el taller abierto. Arregló siete en total."
+      },
+      {
+        "id": "local_1796870433883_zcx",
+        "date": "2026-12-10",
+        "day": 244,
+        "source": "local",
+        "name": "Bel Sol",
         "category": "fantástico",
-        "text": "Luma Río fue testigo de cómo un portal de luz azul se abrió brevemente en la ladera de la montaña. No dejó rastro."
+        "text": "Vex se materializó cerca de Bel Sol y dejó una nota en un idioma que nadie ha identificado. Bel Sol la guardó."
       },
       {
-        "id": "local_1796772010774_2sw",
-        "date": "2026-12-08",
-        "day": 243,
+        "id": "local_1796870433883_am1",
+        "date": "2026-12-10",
+        "day": 244,
         "source": "local",
-        "name": "Noa Bruma",
-        "category": "contemplativo",
-        "text": "Noa Bruma caminó descalzo por el jardín de musgo. La tierra estaba tibia. Se quedó quieto un largo rato."
+        "name": "Bel Nube",
+        "category": "trivial",
+        "text": "Bel Nube enseñó a tres niños a construir papalotes con materiales reciclados. Los llamaron \"dragones del viento\"."
       },
       {
-        "id": "local_1796772010774_z7k",
-        "date": "2026-12-08",
-        "day": 243,
+        "id": "local_1796870433883_npl",
+        "date": "2026-12-10",
+        "day": 244,
         "source": "local",
-        "name": "Vela Luz",
-        "category": "fantástico",
-        "text": "Vex se materializó cerca de Vela Luz y dejó una nota en un idioma que nadie ha identificado. Vela Luz la guardó."
-      },
-      {
-        "id": "local_1796772010774_py3",
-        "date": "2026-12-08",
-        "day": 243,
-        "source": "local",
-        "name": "Luma Bruma",
-        "category": "interpersonal",
-        "text": "Luma Bruma tuvo una conversación que duró hasta el amanecer. No recordaba la última vez que había hablado así de verdad."
+        "name": "Bel Nube",
+        "category": "trivial",
+        "text": "Bel Nube pasó el día sin hacer nada productivo y por primera vez en mucho tiempo, eso estuvo perfectamente bien."
       }
     ]
   },
@@ -72,7 +72,7 @@
       "id": "c2",
       "name": "Iko",
       "type": "robot",
-      "age": 250,
+      "age": 251,
       "role": "compositor y filósofo",
       "location": "Taller Comunal",
       "traits": [
@@ -156,7 +156,7 @@
       "id": "c7",
       "name": "Zerda",
       "type": "robot",
-      "age": 255,
+      "age": 256,
       "role": "agrónoma autónoma",
       "location": "Granja Central",
       "traits": [
@@ -189,7 +189,7 @@
       "id": "c9",
       "name": "Vex",
       "type": "interdimensional",
-      "age": 243,
+      "age": 244,
       "role": "observador de umbrales",
       "location": "La Frontera",
       "traits": [
@@ -381,7 +381,7 @@
       "id": "c_1782568347977",
       "name": "Luma Río",
       "type": "humano",
-      "age": 162,
+      "age": 163,
       "role": "recién nacido",
       "location": "Zona Este",
       "traits": [
@@ -492,7 +492,7 @@
       "id": "c_1785768493087",
       "name": "Luma Bruma",
       "type": "humano",
-      "age": 125,
+      "age": 126,
       "role": "recién nacido",
       "location": "Zona Este",
       "traits": [
@@ -507,7 +507,7 @@
       "id": "c_1786026131546",
       "name": "Vela Nube",
       "type": "humano",
-      "age": 122,
+      "age": 123,
       "role": "recién nacido",
       "location": "Granja Central",
       "traits": [
@@ -570,7 +570,7 @@
       "id": "c_1787489264358",
       "name": "Ari Sol",
       "type": "humano",
-      "age": 105,
+      "age": 106,
       "role": "recién nacido",
       "location": "Plaza Central",
       "traits": [
@@ -617,7 +617,7 @@
       "id": "c_1788202704488",
       "name": "Bel Nube",
       "type": "humano",
-      "age": 97,
+      "age": 98,
       "role": "recién nacido",
       "location": "Plaza Central",
       "traits": [
@@ -632,7 +632,7 @@
       "id": "c_1789056405219_i",
       "name": "Vela Luz",
       "type": "humano",
-      "age": 118,
+      "age": 119,
       "role": "recién llegado",
       "location": "El Mirador",
       "traits": [
@@ -647,7 +647,7 @@
       "id": "c_1789662944869_i",
       "name": "Noa Bruma",
       "type": "robot",
-      "age": 114,
+      "age": 115,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -662,7 +662,7 @@
       "id": "c_1789832400392_i",
       "name": "Noa Río",
       "type": "humano",
-      "age": 101,
+      "age": 102,
       "role": "recién llegado",
       "location": "Plaza Central",
       "traits": [
@@ -693,7 +693,7 @@
       "id": "c_1790962840672",
       "name": "Sal Tierra",
       "type": "humano",
-      "age": 65,
+      "age": 66,
       "role": "recién nacido",
       "location": "Granja Central",
       "traits": [
@@ -708,7 +708,7 @@
       "id": "c_1791043207272",
       "name": "Vela Musgo",
       "type": "humano",
-      "age": 64,
+      "age": 65,
       "role": "recién nacido",
       "location": "El Mirador",
       "traits": [
@@ -723,7 +723,7 @@
       "id": "c_1791310078016_i",
       "name": "Gael Bruma",
       "type": "humano",
-      "age": 107,
+      "age": 108,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -754,7 +754,7 @@
       "id": "c_1792688048802_i",
       "name": "Sal Savia",
       "type": "humano",
-      "age": 65,
+      "age": 66,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -769,7 +769,7 @@
       "id": "c_1793991955991",
       "name": "Remi Raíz",
       "type": "humano",
-      "age": 31,
+      "age": 32,
       "role": "recién nacido",
       "location": "Lago del Sur",
       "traits": [
@@ -784,7 +784,7 @@
       "id": "c_1794597868342_i",
       "name": "Bel Nube",
       "type": "humano",
-      "age": 60,
+      "age": 61,
       "role": "recién llegado",
       "location": "Zona Este",
       "traits": [
@@ -815,7 +815,7 @@
       "id": "c_1795287257775_i",
       "name": "Bel Sol",
       "type": "humano",
-      "age": 55,
+      "age": 56,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -830,7 +830,7 @@
       "id": "c_1795983062259_i",
       "name": "Gael Musgo",
       "type": "animal",
-      "age": 27,
+      "age": 28,
       "role": "recién llegado",
       "location": "Granja Central",
       "traits": [
@@ -845,7 +845,7 @@
       "id": "c_1796693842874_i",
       "name": "Fio Flor",
       "type": "robot",
-      "age": 41,
+      "age": 42,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -900,6 +900,42 @@
     }
   ],
   "history": [
+    {
+      "id": "local_1796870433883_ox6",
+      "date": "2026-12-10",
+      "day": 244,
+      "source": "local",
+      "name": "Sal Savia",
+      "category": "trivial",
+      "text": "Sal Savia pasó la mañana reparando bicicletas en el taller abierto. Arregló siete en total."
+    },
+    {
+      "id": "local_1796870433883_zcx",
+      "date": "2026-12-10",
+      "day": 244,
+      "source": "local",
+      "name": "Bel Sol",
+      "category": "fantástico",
+      "text": "Vex se materializó cerca de Bel Sol y dejó una nota en un idioma que nadie ha identificado. Bel Sol la guardó."
+    },
+    {
+      "id": "local_1796870433883_am1",
+      "date": "2026-12-10",
+      "day": 244,
+      "source": "local",
+      "name": "Bel Nube",
+      "category": "trivial",
+      "text": "Bel Nube enseñó a tres niños a construir papalotes con materiales reciclados. Los llamaron \"dragones del viento\"."
+    },
+    {
+      "id": "local_1796870433883_npl",
+      "date": "2026-12-10",
+      "day": 244,
+      "source": "local",
+      "name": "Bel Nube",
+      "category": "trivial",
+      "text": "Bel Nube pasó el día sin hacer nada productivo y por primera vez en mucho tiempo, eso estuvo perfectamente bien."
+    },
     {
       "id": "local_1796772010774_e2f",
       "date": "2026-12-08",
@@ -1763,42 +1799,6 @@
       "name": "Mira Luz",
       "category": "muerte",
       "text": "Mira Luz falleció hoy."
-    },
-    {
-      "id": "local_1794767948579_nfd",
-      "date": "2026-11-15",
-      "day": 221,
-      "source": "local",
-      "name": "Noa Río",
-      "category": "ecológico",
-      "text": "Una tormenta inesperada pasó sobre el sector de Noa Río. Duró poco pero dejó el aire oliendo a promesas."
-    },
-    {
-      "id": "local_1794767948579_e7e",
-      "date": "2026-11-15",
-      "day": 221,
-      "source": "local",
-      "name": "Luma Bruma",
-      "category": "contemplativo",
-      "text": "Luma Bruma caminó descalzo por el jardín de musgo. La tierra estaba tibia. Se quedó quieto un largo rato."
-    },
-    {
-      "id": "local_1794767948579_5pq",
-      "date": "2026-11-15",
-      "day": 221,
-      "source": "local",
-      "name": "Gael Bruma",
-      "category": "trivial",
-      "text": "Gael Bruma horneó pan de masa madre. El aroma convocó a media docena de vecinos sin que nadie los invitara."
-    },
-    {
-      "id": "local_1794767948579_7ww",
-      "date": "2026-11-15",
-      "day": 221,
-      "source": "local",
-      "name": "Ari Sol",
-      "category": "trivial",
-      "text": "Ari Sol preparó una olla de sopa de verduras y la repartió entre los vecinos. Alguien dijo que era la mejor del año."
     }
   ]
 }
