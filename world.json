@@ -1,52 +1,79 @@
 {
   "world": {
     "name": "Ventania",
-    "day": 257,
-    "date": "2026-12-22",
+    "day": 258,
+    "date": "2026-12-23",
     "season": "otoño",
-    "seasonDay": 78,
-    "climate": "nublado",
+    "seasonDay": 79,
+    "climate": "lluvioso",
     "resources": {
       "food": 91,
-      "energy": 6,
+      "energy": 3,
       "mood": 0
     },
     "todayEvents": [
       {
-        "id": "local_1797965887958_gkj",
-        "date": "2026-12-22",
-        "day": 257,
+        "id": "local_1798051829465_zdy",
+        "date": "2026-12-23",
+        "day": 258,
         "source": "local",
+        "name": "Ari Sol",
+        "category": "contemplativo",
+        "text": "Ari Sol pasó la tarde bajo el árbol de mimbre. Las hojas susurraban algo parecido a una canción de cuna."
+      },
+      {
+        "id": "local_1798051829465_mjf",
+        "date": "2026-12-23",
+        "day": 258,
+        "source": "local",
+        "name": "Luma Río",
+        "category": "trivial",
+        "text": "Luma Río enseñó a tres niños a construir papalotes con materiales reciclados. Los llamaron \"dragones del viento\"."
+      },
+      {
+        "id": "local_1798051829465_qbk",
+        "date": "2026-12-23",
+        "day": 258,
+        "source": "local",
+        "name": "Remi Raíz",
+        "category": "contemplativo",
+        "text": "Remi Raíz se despertó antes del amanecer y contempló el cielo cambiando de color sobre los paneles solares."
+      },
+      {
+        "id": "local_1798051829465_kiy",
+        "date": "2026-12-23",
+        "day": 258,
+        "source": "local",
+        "name": "Remi Raíz",
+        "category": "fantástico",
+        "text": "Remi Raíz fue testigo de cómo un portal de luz azul se abrió brevemente en la ladera de la montaña. No dejó rastro."
+      },
+      {
+        "id": "v_1798051829465d",
+        "date": "2026-12-23",
+        "day": 258,
+        "source": "mundo",
+        "name": "Luma Bruma",
+        "category": "muerte",
+        "text": "Luma Bruma falleció hoy."
+      },
+      {
+        "id": "v_1798051829465d",
+        "date": "2026-12-23",
+        "day": 258,
+        "source": "mundo",
         "name": "Gael Musgo",
-        "category": "fantástico",
-        "text": "Vex se materializó cerca de Gael Musgo y dejó una nota en un idioma que nadie ha identificado. Gael Musgo la guardó."
+        "category": "muerte",
+        "text": "Gael Musgo falleció hoy."
       },
       {
-        "id": "local_1797965887958_r70",
-        "date": "2026-12-22",
-        "day": 257,
-        "source": "local",
-        "name": "Noa Río",
-        "category": "trivial",
-        "text": "Noa Río catalogó semillas del banco comunal y encontró una variedad que nadie recordaba haber guardado."
-      },
-      {
-        "id": "local_1797965887958_dt4",
-        "date": "2026-12-22",
-        "day": 257,
-        "source": "local",
-        "name": "Vela Nube",
-        "category": "trivial",
-        "text": "Vela Nube enseñó a tres niños a construir papalotes con materiales reciclados. Los llamaron \"dragones del viento\"."
-      },
-      {
-        "id": "local_1797965887958_4bc",
-        "date": "2026-12-22",
-        "day": 257,
-        "source": "local",
-        "name": "Vex",
-        "category": "fantástico",
-        "text": "Vex encontró en el molino abandonado una habitación nueva que nadie había visto. Contenía mapas de otro tiempo."
+        "id": "v_1798051829465a",
+        "date": "2026-12-23",
+        "day": 258,
+        "source": "mundo",
+        "name": "Mira Río",
+        "category": "llegada",
+        "text": "Mira Río llegó al mundo hoy."
       }
     ]
   },
@@ -72,7 +99,7 @@
       "id": "c2",
       "name": "Iko",
       "type": "robot",
-      "age": 264,
+      "age": 265,
       "role": "compositor y filósofo",
       "location": "Taller Comunal",
       "traits": [
@@ -156,7 +183,7 @@
       "id": "c7",
       "name": "Zerda",
       "type": "robot",
-      "age": 269,
+      "age": 270,
       "role": "agrónoma autónoma",
       "location": "Granja Central",
       "traits": [
@@ -189,7 +216,7 @@
       "id": "c9",
       "name": "Vex",
       "type": "interdimensional",
-      "age": 257,
+      "age": 258,
       "role": "observador de umbrales",
       "location": "La Frontera",
       "traits": [
@@ -381,7 +408,7 @@
       "id": "c_1782568347977",
       "name": "Luma Río",
       "type": "humano",
-      "age": 176,
+      "age": 177,
       "role": "recién nacido",
       "location": "Zona Este",
       "traits": [
@@ -492,22 +519,23 @@
       "id": "c_1785768493087",
       "name": "Luma Bruma",
       "type": "humano",
-      "age": 139,
+      "age": 140,
       "role": "recién nacido",
       "location": "Zona Este",
       "traits": [
         "curioso"
       ],
       "emotion": "asombro puro",
-      "alive": true,
+      "alive": false,
       "belief": null,
-      "faction": null
+      "faction": null,
+      "deathDay": 258
     },
     {
       "id": "c_1786026131546",
       "name": "Vela Nube",
       "type": "humano",
-      "age": 136,
+      "age": 137,
       "role": "recién nacido",
       "location": "Granja Central",
       "traits": [
@@ -570,7 +598,7 @@
       "id": "c_1787489264358",
       "name": "Ari Sol",
       "type": "humano",
-      "age": 119,
+      "age": 120,
       "role": "recién nacido",
       "location": "Plaza Central",
       "traits": [
@@ -633,7 +661,7 @@
       "id": "c_1789056405219_i",
       "name": "Vela Luz",
       "type": "humano",
-      "age": 132,
+      "age": 133,
       "role": "recién llegado",
       "location": "El Mirador",
       "traits": [
@@ -648,7 +676,7 @@
       "id": "c_1789662944869_i",
       "name": "Noa Bruma",
       "type": "robot",
-      "age": 128,
+      "age": 129,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -663,7 +691,7 @@
       "id": "c_1789832400392_i",
       "name": "Noa Río",
       "type": "humano",
-      "age": 115,
+      "age": 116,
       "role": "recién llegado",
       "location": "Plaza Central",
       "traits": [
@@ -694,7 +722,7 @@
       "id": "c_1790962840672",
       "name": "Sal Tierra",
       "type": "humano",
-      "age": 79,
+      "age": 80,
       "role": "recién nacido",
       "location": "Granja Central",
       "traits": [
@@ -709,7 +737,7 @@
       "id": "c_1791043207272",
       "name": "Vela Musgo",
       "type": "humano",
-      "age": 78,
+      "age": 79,
       "role": "recién nacido",
       "location": "El Mirador",
       "traits": [
@@ -724,7 +752,7 @@
       "id": "c_1791310078016_i",
       "name": "Gael Bruma",
       "type": "humano",
-      "age": 121,
+      "age": 122,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -755,7 +783,7 @@
       "id": "c_1792688048802_i",
       "name": "Sal Savia",
       "type": "humano",
-      "age": 79,
+      "age": 80,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -770,7 +798,7 @@
       "id": "c_1793991955991",
       "name": "Remi Raíz",
       "type": "humano",
-      "age": 45,
+      "age": 46,
       "role": "recién nacido",
       "location": "Lago del Sur",
       "traits": [
@@ -785,7 +813,7 @@
       "id": "c_1794597868342_i",
       "name": "Bel Nube",
       "type": "humano",
-      "age": 74,
+      "age": 75,
       "role": "recién llegado",
       "location": "Zona Este",
       "traits": [
@@ -816,7 +844,7 @@
       "id": "c_1795287257775_i",
       "name": "Bel Sol",
       "type": "humano",
-      "age": 69,
+      "age": 70,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -831,22 +859,23 @@
       "id": "c_1795983062259_i",
       "name": "Gael Musgo",
       "type": "animal",
-      "age": 41,
+      "age": 42,
       "role": "recién llegado",
       "location": "Granja Central",
       "traits": [
         "viajero"
       ],
       "emotion": "esperanza",
-      "alive": true,
+      "alive": false,
       "belief": "panteísta",
-      "faction": "Ecoverde"
+      "faction": "Ecoverde",
+      "deathDay": 258
     },
     {
       "id": "c_1796693842874_i",
       "name": "Fio Flor",
       "type": "robot",
-      "age": 55,
+      "age": 56,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -861,7 +890,7 @@
       "id": "c_1797328142442",
       "name": "Luma Agua",
       "type": "humano",
-      "age": 8,
+      "age": 9,
       "role": "recién nacido",
       "location": "Granja Central",
       "traits": [
@@ -876,7 +905,7 @@
       "id": "c_1797786145788",
       "name": "Bel Luz",
       "type": "humano",
-      "age": 2,
+      "age": 3,
       "role": "recién nacido",
       "location": "Zona Este",
       "traits": [
@@ -886,6 +915,21 @@
       "alive": true,
       "belief": null,
       "faction": null
+    },
+    {
+      "id": "c_1798051829283_i",
+      "name": "Mira Río",
+      "type": "humano",
+      "age": 36,
+      "role": "recién llegado",
+      "location": "Zona Este",
+      "traits": [
+        "silencioso"
+      ],
+      "emotion": "nostalgia",
+      "alive": true,
+      "belief": "animista",
+      "faction": "Círculo Raíz"
     }
   ],
   "locations": [
@@ -931,6 +975,69 @@
     }
   ],
   "history": [
+    {
+      "id": "local_1798051829465_zdy",
+      "date": "2026-12-23",
+      "day": 258,
+      "source": "local",
+      "name": "Ari Sol",
+      "category": "contemplativo",
+      "text": "Ari Sol pasó la tarde bajo el árbol de mimbre. Las hojas susurraban algo parecido a una canción de cuna."
+    },
+    {
+      "id": "local_1798051829465_mjf",
+      "date": "2026-12-23",
+      "day": 258,
+      "source": "local",
+      "name": "Luma Río",
+      "category": "trivial",
+      "text": "Luma Río enseñó a tres niños a construir papalotes con materiales reciclados. Los llamaron \"dragones del viento\"."
+    },
+    {
+      "id": "local_1798051829465_qbk",
+      "date": "2026-12-23",
+      "day": 258,
+      "source": "local",
+      "name": "Remi Raíz",
+      "category": "contemplativo",
+      "text": "Remi Raíz se despertó antes del amanecer y contempló el cielo cambiando de color sobre los paneles solares."
+    },
+    {
+      "id": "local_1798051829465_kiy",
+      "date": "2026-12-23",
+      "day": 258,
+      "source": "local",
+      "name": "Remi Raíz",
+      "category": "fantástico",
+      "text": "Remi Raíz fue testigo de cómo un portal de luz azul se abrió brevemente en la ladera de la montaña. No dejó rastro."
+    },
+    {
+      "id": "v_1798051829465d",
+      "date": "2026-12-23",
+      "day": 258,
+      "source": "mundo",
+      "name": "Luma Bruma",
+      "category": "muerte",
+      "text": "Luma Bruma falleció hoy."
+    },
+    {
+      "id": "v_1798051829465d",
+      "date": "2026-12-23",
+      "day": 258,
+      "source": "mundo",
+      "name": "Gael Musgo",
+      "category": "muerte",
+      "text": "Gael Musgo falleció hoy."
+    },
+    {
+      "id": "v_1798051829465a",
+      "date": "2026-12-23",
+      "day": 258,
+      "source": "mundo",
+      "name": "Mira Río",
+      "category": "llegada",
+      "text": "Mira Río llegó al mundo hoy."
+    },
     {
       "id": "local_1797965887958_gkj",
       "date": "2026-12-22",
@@ -1767,69 +1874,6 @@
       "name": "Sal Savia",
       "category": "fantástico",
       "text": "Sal Savia encontró en su jardín una planta que no existía ayer. Sus flores cambian de color según quién las mira."
-    },
-    {
-      "id": "local_1796088662583_r90",
-      "date": "2026-12-01",
-      "day": 236,
-      "source": "local",
-      "name": "Sal Tierra",
-      "category": "fantástico",
-      "text": "Vex se materializó cerca de Sal Tierra y dejó una nota en un idioma que nadie ha identificado. Sal Tierra la guardó."
-    },
-    {
-      "id": "local_1795983062461_ygt",
-      "date": "2026-11-29",
-      "day": 235,
-      "source": "local",
-      "name": "Juno Tierra",
-      "category": "fantástico",
-      "text": "Juno Tierra fue testigo de cómo un portal de luz azul se abrió brevemente en la ladera de la montaña. No dejó rastro."
-    },
-    {
-      "id": "local_1795983062461_0nd",
-      "date": "2026-11-29",
-      "day": 235,
-      "source": "local",
-      "name": "Luma Musgo",
-      "category": "fantástico",
-      "text": "Luma Musgo encontró en el molino abandonado una habitación nueva que nadie había visto. Contenía mapas de otro tiempo."
-    },
-    {
-      "id": "local_1795983062461_qk1",
-      "date": "2026-11-29",
-      "day": 235,
-      "source": "local",
-      "name": "Bel Sol",
-      "category": "contemplativo",
-      "text": "Bel Sol pasó la tarde bajo el árbol de mimbre. Las hojas susurraban algo parecido a una canción de cuna."
-    },
-    {
-      "id": "local_1795983062461_j6b",
-      "date": "2026-11-29",
-      "day": 235,
-      "source": "local",
-      "name": "Zerda",
-      "category": "trivial",
-      "text": "Zerda preparó una olla de sopa de verduras y la repartió entre los vecinos. Alguien dijo que era la mejor del año."
-    },
-    {
-      "id": "v_1795983062461a",
-      "date": "2026-11-29",
-      "day": 235,
-      "source": "mundo",
-      "name": "Gael Musgo",
-      "category": "llegada",
-      "text": "Gael Musgo llegó al mundo hoy."
-    },
-    {
-      "id": "local_1795895082671_zxs",
-      "date": "2026-11-28",
-      "day": 234,
-      "source": "local",
-      "name": "Sal Tierra",
-      "category": "trivial",
-      "text": "Sal Tierra catalogó semillas del banco comunal y encontró una variedad que nadie recordaba haber guardado."
     }
   ]
 }
