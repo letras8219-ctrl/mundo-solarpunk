@@ -1,52 +1,52 @@
 {
   "world": {
     "name": "Ventania",
-    "day": 260,
-    "date": "2026-12-25",
+    "day": 261,
+    "date": "2026-12-26",
     "season": "otoño",
-    "seasonDay": 81,
-    "climate": "soleado",
+    "seasonDay": 82,
+    "climate": "nublado",
     "resources": {
-      "food": 94,
-      "energy": 0,
+      "food": 96,
+      "energy": 1,
       "mood": 0
     },
     "todayEvents": [
       {
-        "id": "local_1798223469458_vsp",
-        "date": "2026-12-25",
-        "day": 260,
+        "id": "local_1798306241977_vfx",
+        "date": "2026-12-26",
+        "day": 261,
         "source": "local",
-        "name": "Vela Nube",
-        "category": "trivial",
-        "text": "Vela Nube preparó una olla de sopa de verduras y la repartió entre los vecinos. Alguien dijo que era la mejor del año."
-      },
-      {
-        "id": "local_1798223469458_2zo",
-        "date": "2026-12-25",
-        "day": 260,
-        "source": "local",
-        "name": "Fio Flor",
-        "category": "trivial",
-        "text": "Fio Flor pasó la mañana reparando bicicletas en el taller abierto. Arregló siete en total."
-      },
-      {
-        "id": "local_1798223469458_xt2",
-        "date": "2026-12-25",
-        "day": 260,
-        "source": "local",
-        "name": "Sal Tierra",
+        "name": "Luma Agua",
         "category": "contemplativo",
-        "text": "Sal Tierra se quedó en el Mirador hasta que el último color del atardecer desapareció. No dijo nada al regresar."
+        "text": "Luma Agua pasó la tarde bajo el árbol de mimbre. Las hojas susurraban algo parecido a una canción de cuna."
       },
       {
-        "id": "local_1798223469458_w81",
-        "date": "2026-12-25",
-        "day": 260,
+        "id": "local_1798306241977_bbe",
+        "date": "2026-12-26",
+        "day": 261,
         "source": "local",
         "name": "Bel Sol",
+        "category": "fantástico",
+        "text": "Una mariposa de alas plateadas siguió a Bel Sol todo el día. Donde se posaba, las plantas florecían en segundos."
+      },
+      {
+        "id": "local_1798306241977_u6n",
+        "date": "2026-12-26",
+        "day": 261,
+        "source": "local",
+        "name": "Mira Río",
+        "category": "interpersonal",
+        "text": "Mira Río tuvo una conversación que duró hasta el amanecer. No recordaba la última vez que había hablado así de verdad."
+      },
+      {
+        "id": "local_1798306241977_6ri",
+        "date": "2026-12-26",
+        "day": 261,
+        "source": "local",
+        "name": "Bel Luz",
         "category": "trivial",
-        "text": "Bel Sol organizó una partida de cartas en la terraza. Ganó, pero fue generoso con los perdedores."
+        "text": "Bel Luz catalogó semillas del banco comunal y encontró una variedad que nadie recordaba haber guardado."
       }
     ]
   },
@@ -72,7 +72,7 @@
       "id": "c2",
       "name": "Iko",
       "type": "robot",
-      "age": 267,
+      "age": 268,
       "role": "compositor y filósofo",
       "location": "Taller Comunal",
       "traits": [
@@ -156,7 +156,7 @@
       "id": "c7",
       "name": "Zerda",
       "type": "robot",
-      "age": 272,
+      "age": 273,
       "role": "agrónoma autónoma",
       "location": "Granja Central",
       "traits": [
@@ -189,7 +189,7 @@
       "id": "c9",
       "name": "Vex",
       "type": "interdimensional",
-      "age": 260,
+      "age": 261,
       "role": "observador de umbrales",
       "location": "La Frontera",
       "traits": [
@@ -381,7 +381,7 @@
       "id": "c_1782568347977",
       "name": "Luma Río",
       "type": "humano",
-      "age": 179,
+      "age": 180,
       "role": "recién nacido",
       "location": "Zona Este",
       "traits": [
@@ -508,7 +508,7 @@
       "id": "c_1786026131546",
       "name": "Vela Nube",
       "type": "humano",
-      "age": 139,
+      "age": 140,
       "role": "recién nacido",
       "location": "Granja Central",
       "traits": [
@@ -571,7 +571,7 @@
       "id": "c_1787489264358",
       "name": "Ari Sol",
       "type": "humano",
-      "age": 122,
+      "age": 123,
       "role": "recién nacido",
       "location": "Plaza Central",
       "traits": [
@@ -634,7 +634,7 @@
       "id": "c_1789056405219_i",
       "name": "Vela Luz",
       "type": "humano",
-      "age": 135,
+      "age": 136,
       "role": "recién llegado",
       "location": "El Mirador",
       "traits": [
@@ -649,7 +649,7 @@
       "id": "c_1789662944869_i",
       "name": "Noa Bruma",
       "type": "robot",
-      "age": 131,
+      "age": 132,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -664,7 +664,7 @@
       "id": "c_1789832400392_i",
       "name": "Noa Río",
       "type": "humano",
-      "age": 118,
+      "age": 119,
       "role": "recién llegado",
       "location": "Plaza Central",
       "traits": [
@@ -695,7 +695,7 @@
       "id": "c_1790962840672",
       "name": "Sal Tierra",
       "type": "humano",
-      "age": 82,
+      "age": 83,
       "role": "recién nacido",
       "location": "Granja Central",
       "traits": [
@@ -710,7 +710,7 @@
       "id": "c_1791043207272",
       "name": "Vela Musgo",
       "type": "humano",
-      "age": 81,
+      "age": 82,
       "role": "recién nacido",
       "location": "El Mirador",
       "traits": [
@@ -725,7 +725,7 @@
       "id": "c_1791310078016_i",
       "name": "Gael Bruma",
       "type": "humano",
-      "age": 124,
+      "age": 125,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -756,7 +756,7 @@
       "id": "c_1792688048802_i",
       "name": "Sal Savia",
       "type": "humano",
-      "age": 82,
+      "age": 83,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -771,7 +771,7 @@
       "id": "c_1793991955991",
       "name": "Remi Raíz",
       "type": "humano",
-      "age": 48,
+      "age": 49,
       "role": "recién nacido",
       "location": "Lago del Sur",
       "traits": [
@@ -786,7 +786,7 @@
       "id": "c_1794597868342_i",
       "name": "Bel Nube",
       "type": "humano",
-      "age": 77,
+      "age": 78,
       "role": "recién llegado",
       "location": "Zona Este",
       "traits": [
@@ -817,7 +817,7 @@
       "id": "c_1795287257775_i",
       "name": "Bel Sol",
       "type": "humano",
-      "age": 72,
+      "age": 73,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -848,7 +848,7 @@
       "id": "c_1796693842874_i",
       "name": "Fio Flor",
       "type": "robot",
-      "age": 58,
+      "age": 59,
       "role": "recién llegado",
       "location": "Lago del Sur",
       "traits": [
@@ -863,7 +863,7 @@
       "id": "c_1797328142442",
       "name": "Luma Agua",
       "type": "humano",
-      "age": 11,
+      "age": 12,
       "role": "recién nacido",
       "location": "Granja Central",
       "traits": [
@@ -878,7 +878,7 @@
       "id": "c_1797786145788",
       "name": "Bel Luz",
       "type": "humano",
-      "age": 5,
+      "age": 6,
       "role": "recién nacido",
       "location": "Zona Este",
       "traits": [
@@ -893,7 +893,7 @@
       "id": "c_1798051829283_i",
       "name": "Mira Río",
       "type": "humano",
-      "age": 38,
+      "age": 39,
       "role": "recién llegado",
       "location": "Zona Este",
       "traits": [
@@ -948,6 +948,42 @@
     }
   ],
   "history": [
+    {
+      "id": "local_1798306241977_vfx",
+      "date": "2026-12-26",
+      "day": 261,
+      "source": "local",
+      "name": "Luma Agua",
+      "category": "contemplativo",
+      "text": "Luma Agua pasó la tarde bajo el árbol de mimbre. Las hojas susurraban algo parecido a una canción de cuna."
+    },
+    {
+      "id": "local_1798306241977_bbe",
+      "date": "2026-12-26",
+      "day": 261,
+      "source": "local",
+      "name": "Bel Sol",
+      "category": "fantástico",
+      "text": "Una mariposa de alas plateadas siguió a Bel Sol todo el día. Donde se posaba, las plantas florecían en segundos."
+    },
+    {
+      "id": "local_1798306241977_u6n",
+      "date": "2026-12-26",
+      "day": 261,
+      "source": "local",
+      "name": "Mira Río",
+      "category": "interpersonal",
+      "text": "Mira Río tuvo una conversación que duró hasta el amanecer. No recordaba la última vez que había hablado así de verdad."
+    },
+    {
+      "id": "local_1798306241977_6ri",
+      "date": "2026-12-26",
+      "day": 261,
+      "source": "local",
+      "name": "Bel Luz",
+      "category": "trivial",
+      "text": "Bel Luz catalogó semillas del banco comunal y encontró una variedad que nadie recordaba haber guardado."
+    },
     {
       "id": "local_1798223469458_vsp",
       "date": "2026-12-25",
@@ -1811,42 +1847,6 @@
       "name": "Luma Musgo",
       "category": "muerte",
       "text": "Luma Musgo falleció hoy."
-    },
-    {
-      "id": "local_1796309247598_slm",
-      "date": "2026-12-03",
-      "day": 238,
-      "source": "local",
-      "name": "Luma Bruma",
-      "category": "contemplativo",
-      "text": "Luma Bruma pasó la tarde bajo el árbol de mimbre. Las hojas susurraban algo parecido a una canción de cuna."
-    },
-    {
-      "id": "local_1796309247598_h3c",
-      "date": "2026-12-03",
-      "day": 238,
-      "source": "local",
-      "name": "Ari Sol",
-      "category": "trivial",
-      "text": "Ari Sol organizó una partida de cartas en la terraza. Ganó, pero fue generoso con los perdedores."
-    },
-    {
-      "id": "local_1796309247598_myd",
-      "date": "2026-12-03",
-      "day": 238,
-      "source": "local",
-      "name": "Luma Río",
-      "category": "fantástico",
-      "text": "Vex se materializó cerca de Luma Río y dejó una nota en un idioma que nadie ha identificado. Luma Río la guardó."
-    },
-    {
-      "id": "local_1796309247598_jlu",
-      "date": "2026-12-03",
-      "day": 238,
-      "source": "local",
-      "name": "Noa Río",
-      "category": "trivial",
-      "text": "Noa Río horneó pan de masa madre. El aroma convocó a media docena de vecinos sin que nadie los invitara."
     }
   ]
 }
